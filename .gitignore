@@ -1,0 +1,19 @@
+# Secrets (CRITICAL)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
